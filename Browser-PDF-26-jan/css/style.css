@@ -1,0 +1,474 @@
+body {
+  background: #f5f5f5;
+}
+
+.banner-img {
+  object-fit: cover;
+  width: 100%;height: auto;
+}
+
+.product-card {
+  border-radius: 10px;
+}
+
+.save {
+  color: green;
+  font-weight: bold;
+}
+.save-box.ms-1 {
+    line-height: 15px;
+}
+
+.price .old {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.price .new {
+  color: red;
+  font-weight: bold;
+}
+
+.light {
+  box-shadow: 0 4px 12px rgba(0,0,0,.15);
+}
+
+.strong {
+  box-shadow: 0 8px 20px rgba(0,0,0,.3);
+}
+
+
+/*********New updated css*******/
+body {
+  background: #f5f5f5;
+}
+
+/* Banner datepicker */
+.festival-date {
+  bottom: 20%;
+    left: 0;
+    right: -30px;
+    min-width: 200px;
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(to right, #6A1B9A 0%, #8E24AA 50%, #D81B60 100%);;
+    color: #fff;
+    font-weight: 700;
+    font-size: 22px;
+    padding: 0px 6px;
+    border-radius: 0;
+    transform: skew(-25deg);
+    width: 28%;
+    margin: 0 auto;
+    z-index: 1;
+}
+
+/* ===== OFFER CARD ===== */
+.offer-inner {
+  background: #fff;
+  border-radius: 25px 0 25px 0;
+  padding: 10px;
+  height: 100%;
+}
+
+/* Header */
+.only .offer-header {
+  align-items: start;
+
+}
+.offer-header {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 85px;
+}
+
+.offer-header img {
+  width: 70px;
+}
+
+/* SAVE text */
+.save-text, .save-amount {
+  color: #e53935;
+  font-weight: 800;
+  font-size: 16px;
+  line-height: 1;
+}
+
+/* Price text */
+.ngsa {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.mrp {
+  font-size: 13px;
+  color: #666;
+}
+
+.mrp span {
+  text-decoration: line-through;
+}
+
+/* Description */
+.description {
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+/* ===== SHADOW VARIANTS ===== */
+.select-card-border {
+  box-shadow: unset;
+}
+.shadow-orange {
+  box-shadow: 0 6px 14px rgba(255,152,0,.35);
+}
+
+.shadow-dual {
+  box-shadow:
+    -4px 6px 12px rgba(76,175,80,.35),
+     4px 6px 12px rgba(255,152,0,.35);
+}
+
+.shadow-strong {
+  box-shadow: 0 10px 22px rgba(0,0,0,.3);
+}
+
+/* PDF-only elements */
+.pdf-only {
+  display: none;
+}
+
+
+.offer-wrapper:before, .offer-wrapper:after {
+    position: absolute;
+    background: #fff;
+    width: 8px;
+    height: 4px;
+    content: '';
+}
+.offer-wrapper:before {
+    bottom: 0;}
+
+.offer-wrapper:after {
+  top: 0;    right: -2px;
+}
+/* ===== BACKGROUND VARIANTS ===== */
+.offer-card.select-card-background {
+  background: #fff;
+}
+.offer-card.bg-white {
+  background: #ffffff;
+}
+.offer-card.bg-lightGreen {
+  background: #e8f5e9;
+}
+.offer-card.bg-lightOrange {
+  background: #fff3e0;
+}
+.offer-card.bg-lightPink {
+  background: #fce4ec;
+}
+.offer-card.bg-lightBlue {
+  background: #e3f2fd;
+}
+
+/*********shadow color**********/
+/* OUTER BORDER */
+.offer-wrapper {
+      padding: 0 4px 4px 0px;
+    border-radius: 26px 0px 22px 0px;
+    background: linear-gradient(229deg, #EA6812 0%, #14A446 100%);
+    box-shadow: inset 0 0 0 rgb(175 76 76 / 0%), 0 0 0 rgb(255 0 0 / 0%);
+    position: relative;
+  }
+
+/* INNER WHITE CARD */
+.offer-card {
+  background: #ffffff;
+  border-radius: 24px 0 20px 0;
+      border: 1px solid #7ea839;
+  padding: 12px;
+      min-height: 195px;
+        width: 99.5%;
+}
+
+.product-img {
+  width: 70px;
+  height: auto;
+}
+
+/* TEXT */
+.save {
+  color: #e53935;
+  font-weight: 800;
+  font-size: 22px;
+  line-height: 1;
+}
+
+.price {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.mrp {
+  font-size: 13px;
+  color: #666;margin-bottom: 0;
+  display: flex;
+    gap: 5px;
+}
+
+.mrp span {
+  text-decoration: line-through;
+}
+
+.desc {
+  margin-top: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* PDF PAGE BREAK */
+.page-break {
+  page-break-before: always;
+}
+
+/* Ensure dropdowns never appear */
+.hide-pdf {
+  display: block;
+}
+/* 
+.pdf-mode .hide-pdf {
+  display: none !important;
+} */
+
+/* PDF PAGE BREAK */
+.page-break {
+  page-break-before: always;
+}
+
+/* Ensure dropdowns never appear */
+.hide-pdf {
+  display: block;
+}
+
+.pdf-mode .hide-pdf {
+  display: none !important;
+}
+
+
+@media print {
+  .hide-pdf { display: none !important; }
+}
+.col-lg-3.col-md-4.col-sm-6.col-12 {
+    margin-top: 19px;
+}
+/******Banner background and other images************/
+/*.banner-bg {
+  background-image: url('img/banner-bg.png');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}*/
+.banner-bg .logo {
+      top: 0;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    width: 35%;
+}
+.banner-bg .main-festival {
+      top: 13%;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    max-width: 80%;
+/*    height: 700px;*/
+}
+.banner-bg .mega-sale {
+      bottom: 24%;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    width: 50%;
+}
+
+/************Footer***********/
+.offer-footer {
+      background: #ff2d2d;
+      color: #fff;
+      padding: 25px 20px;
+      position: relative;
+    }
+
+    .offer-footer h4 {
+      font-weight: 800;
+      font-size: 28px;
+      margin-bottom: 15px;
+      letter-spacing: 1px;
+    }
+
+    .offer-footer ul {
+      padding-left: 0;
+      list-style: none;
+      margin-bottom: 0;
+    }
+
+    .offer-footer ul li {
+      font-size: 18px;
+      margin-bottom: 8px;
+      position: relative;
+      padding-left: 25px;
+      font-weight: 500;
+    }
+
+    .offer-footer ul li::before {
+      content: "●";
+      position: absolute;
+      left: 0;
+      color: #ffcc00;
+      font-size: 14px;
+      top: 4px;
+    }
+
+    .bottom-strip {
+      height: 6px;
+      background: linear-gradient(to right, #e10600e3, #b67524);
+      width: 100%;
+    }
+
+    @media (max-width: 768px) {
+      .offer-footer h4 {
+        font-size: 20px;
+      }
+      .offer-footer ul li {
+        font-size: 14px;
+      }
+    }
+    .info-section {
+        padding: 40px 10px 40px 60px;
+    }
+
+    .branch-tag {
+        display: inline-block;
+        background-color: #ff2d2d;
+        color: #fff;
+        padding: 10px 25px;
+        font-size: 22px;
+        font-weight: 600;
+        margin-bottom: 15px;
+    }
+
+    .branch-address {
+        font-size: 14px;
+        line-height: 1.6;
+        color: #000;
+    }
+
+    .phone-box {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .phone-icon {
+        width: 60px;
+        height: 60px;
+        background: #ff2d2d;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-size: 28px;
+    }
+
+    .phone-numbers {
+        font-size: 16px;
+        font-weight: 600;
+        color: #000;
+    }
+
+    .mrp-text {
+        font-size: 16px;
+        font-weight: 700;
+        margin-top: 10px;
+    }
+
+    .terms-text {
+        font-size: 14px;
+        margin-top: 10px;
+        line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+        .branch-tag {
+            font-size: 18px;
+        }
+        .branch-address,
+        .terms-text {
+            font-size: 16px;
+        }
+        .phone-numbers {
+            font-size: 18px;
+        }
+    }
+
+  /*********/
+.bg-soft-sunrise-gradiant {
+  background: linear-gradient(180deg,#FFC9A9 0%,#FFF6F0 50%,#A8D5BA 100%);
+}
+.bg-festive-glow-gradiant {
+    background: linear-gradient(135deg, #EAF6FB, #FDEFF4);
+}
+.bg-elegant-minimal-gradiant {
+  background: linear-gradient(180deg,#FFDAD0 0%,#FFF8F5 50%,#C7EFCF 100%);
+}
+.bg-pastel-gradiant {
+  background: linear-gradient(180deg,#FFE5B4 0%,#FFFFFF 50%,#CDEAC0 100%);
+}
+
+.bg-Soft-Lavender {
+  background: linear-gradient(120deg, #E6FBFF 25%, #F3E8FF 95%);
+}
+.bg-Multicolor {
+    background: linear-gradient(135deg, #FFF1F8, #E8F9FF, #FFFBEA);
+}
+.bg-baby-pink {
+  background: linear-gradient(180deg, #EAF6FF 0%, #FFEAF4 100%);
+}
+.bg-Sky-Blue {
+  background: linear-gradient(to bottom, #FDEBFF, #E6F7FF);
+}
+
+.max-w-300 {
+  max-width: 300px;
+}
+/*********Footer**********/
+@media print {
+
+  .hide-pdf {
+    display: none !important;
+  }
+
+  #pdf-content {
+    padding-bottom: 160px; /* space for footer */
+  }
+
+  .offer-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: block !important;
+  }
+
+  .bottom-strip {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+  }
+  .info-section {
+    /* padding-left: 70px; */
+  }
+}
