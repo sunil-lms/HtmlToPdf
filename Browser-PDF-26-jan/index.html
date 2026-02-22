@@ -1,0 +1,1432 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Festival Offers</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!--***********Bootstrap 5.3***********-->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <div id="pdf-root" class="pdf-root">
+      <!-- Banner -->
+      <section class="banner position-relative">
+        <div class="position-absolute festival-date text-uppercase">
+          <span id="dateText">SELECT DATE</span>
+        </div>
+        <div class="container-fluid p-0 position-relative banner-bg">
+          <img src="img/banner-bg-26jan.jpeg" class="banner-img position-relative" alt="festival" />
+          <!-- <img src="img/main-festival2.png" class="banner-img1 main-festival position-absolute" alt="main-festival" /> -->
+          <!-- <img src="img/logo.png" class="banner-img1 logo position-absolute" alt="logo" /> -->
+        </div>
+        <div class="position-relative1 banner-bg">
+          <img src="img/mega-sale.png" class="banner-img1 mega-sale position-absolute" alt="mega-sale festival" />
+          <!-- <img src="img/flash-sale.png" class="banner-img1 mega-sale position-absolute" alt="flash-sale festival" /> -->
+          
+        </div>
+      </section>
+      <!--*********COMMON CONTROLS***********-->
+        <section id="global-main-background" class="container-fluid global-main-background py-3">
+          <div class="row hide-pdf max-w-300 mx-auto">
+            <div class="col">
+              <label><h5>Background Color</h5></label>
+              <select id="backgroundSelector" class="form-select bg-selector hide-pdf">
+                <option value="select background">Select background</option>
+                <option value="bg-soft-sunrise-gradiant">Festival</option>
+                <option value="bg-festive-glow-gradiant">Holi-1</option>
+                <option value="bg-elegant-minimal-gradiant">Holi-2</option>
+                <option value="bg-pastel-gradiant">Holi-3</option>
+                <option value="bg-Soft-Lavender">Diwali-1</option>
+                <option value="bg-Multicolor">Diwali-2</option>
+                <option value="bg-baby-pink">Diwali-3</option>
+                <option value="bg-Sky-Blue">Gudi Padwa</option>
+              </select>
+            </div>
+          </div>
+          
+          <section class="container my-3 hide-pdf">
+            <div class="row g-2 justify-content-center">
+              <div class="col-md-3">
+                <label><h5>From Date</h5></label>
+                  <input type="date" id="fromDate" class="form-control">
+                </div>
+                <div class="col-md-3">
+                  <label><h5>To Date</h5></label>
+                  <input type="date" id="toDate" class="form-control">
+                </div>
+              <div class="col-md-3 col-sm-6">
+                <label><h5>Box Color</h5></label>
+                  <select id="globalBackground" class="form-select bg-selector hide-pdf">
+                  <option value="select-card-background">Select card background</option>
+                  <option value="bg-white">White</option>
+                  <option value="bg-lightGreen">Light Green</option>
+                  <option value="bg-lightOrange">Light Orange</option>
+                  <option value="bg-lightPink">Light Pink</option>
+                  <option value="bg-lightBlue">Light Blue</option>
+                </select>
+              </div>
+              <div class="col-md-3 col-sm-6">
+                <label><h5>Box Shadow</h5></label>
+                <select id="globalShadow" class="form-select">
+                  <option value="select-card-border">Select card border</option>
+                  <option value="shadow-orange">Orange Glow</option>
+                  <option value="shadow-dual">Green Orange</option>
+                  <option value="shadow-strong">Strong</option>
+                </select>
+              </div>
+            </div>
+          </section>
+      <!--***********PRODUCTS***********-->
+          <section id="products" class="products">
+            <div class="container my-4">
+              <div class="row g-4 justify-content-center">
+                <!--***********PRODUCT CARD 1***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹90</strong></p>
+                            <p class="mrp">MRP <span>₹100</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 2***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card only h-100 d-flex flex-column justify-content-around">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0 fs-400">ONLY</p>
+                          <p class="save-amount mb-0 fs-500">₹10</p>
+                          <div class="offer-body text-center1 p d-none">                        
+                            <p class="ngsa mb-0">PRICE <strong>₹108</strong></p>
+                            <p class="mrp">MRP <span>₹120</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center d-none">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                 <!--***********PRODUCT CARD 3***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹90</strong></p>
+                            <p class="mrp">MRP <span>₹100</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 4***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹108</strong></p>
+                            <p class="mrp">MRP <span>₹120</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 5***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹90</strong></p>
+                            <p class="mrp">MRP <span>₹100</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 6***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹108</strong></p>
+                            <p class="mrp">MRP <span>₹120</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                 <!--***********PRODUCT CARD 7***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹90</strong></p>
+                            <p class="mrp">MRP <span>₹100</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 8***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹108</strong></p>
+                            <p class="mrp">MRP <span>₹120</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 9***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹90</strong></p>
+                            <p class="mrp">MRP <span>₹100</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 10***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹108</strong></p>
+                            <p class="mrp">MRP <span>₹120</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                 <!--***********PRODUCT CARD 11***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹90</strong></p>
+                            <p class="mrp">MRP <span>₹100</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 12***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹108</strong></p>
+                            <p class="mrp">MRP <span>₹120</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 13***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹90</strong></p>
+                            <p class="mrp">MRP <span>₹100</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 14***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹108</strong></p>
+                            <p class="mrp">MRP <span>₹120</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                 <!--***********PRODUCT CARD 15***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹90</strong></p>
+                            <p class="mrp">MRP <span>₹100</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 16***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹108</strong></p>
+                            <p class="mrp">MRP <span>₹120</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 17***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹90</strong></p>
+                            <p class="mrp">MRP <span>₹100</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 18***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹90</strong></p>
+                            <p class="mrp">MRP <span>₹100</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 19***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹108</strong></p>
+                            <p class="mrp">MRP <span>₹120</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 20***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹108</strong></p>
+                            <p class="mrp">MRP <span>₹120</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                 <!--***********PRODUCT CARD 21***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹90</strong></p>
+                            <p class="mrp">MRP <span>₹100</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 22***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹108</strong></p>
+                            <p class="mrp">MRP <span>₹120</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 23***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹90</strong></p>
+                            <p class="mrp">MRP <span>₹100</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 24***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹108</strong></p>
+                            <p class="mrp">MRP <span>₹120</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                 <!--***********PRODUCT CARD 25***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹90</strong></p>
+                            <p class="mrp">MRP <span>₹100</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 26***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹108</strong></p>
+                            <p class="mrp">MRP <span>₹120</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 27***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹90</strong></p>
+                            <p class="mrp">MRP <span>₹100</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 28***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹108</strong></p>
+                            <p class="mrp">MRP <span>₹120</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                 <!--***********PRODUCT CARD 29***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹90</strong></p>
+                            <p class="mrp">MRP <span>₹100</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 30***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹108</strong></p>
+                            <p class="mrp">MRP <span>₹120</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 31***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹90</strong></p>
+                            <p class="mrp">MRP <span>₹100</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 32***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹108</strong></p>
+                            <p class="mrp">MRP <span>₹120</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                 <!--***********PRODUCT CARD 33***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹90</strong></p>
+                            <p class="mrp">MRP <span>₹100</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 34***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹108</strong></p>
+                            <p class="mrp">MRP <span>₹120</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>                
+                <!--***********PRODUCT CARD 35***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹90</strong></p>
+                            <p class="mrp">MRP <span>₹100</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                 <!--***********PRODUCT CARD 36***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹108</strong></p>
+                            <p class="mrp">MRP <span>₹120</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                 <!--***********PRODUCT CARD 37***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹90</strong></p>
+                            <p class="mrp">MRP <span>₹100</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--***********PRODUCT CARD 38***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹108</strong></p>
+                            <p class="mrp">MRP <span>₹120</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>                
+                <!--***********PRODUCT CARD 39***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹90</strong></p>
+                            <p class="mrp">MRP <span>₹100</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                 <!--***********PRODUCT CARD 40***********-->
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                  <div class="offer-wrapper">
+                    <div class="offer-card product-card h-100">
+                      <div class="offer-header">
+                        <div><img src="img/product2.jpg" data-pdf-img alt="festival" /></div>
+                        <div class="save-box ms-1">
+                          <p class="save-text mb-0">SAVE</p>
+                          <p class="save-amount mb-0">₹10</p>
+                          <div class="offer-body text-center1 p">
+                          <p class="save-text mb-0">INGSA</p>
+                            <p class="ngsa mb-0">PRICE <strong>₹108</strong></p>
+                            <p class="mrp">MRP <span>₹120</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="description ngsa text-capitalize">
+                        <span>dettol original germ defence handwash liq 75ml</span>                
+                      </div>
+                      <div class="offer-body text-center">
+                        <!-- Individual Discount -->
+                        <select class="form-select form-select-sm discount hide-pdf mt-2">
+                          <option value="10">10%</option>
+                          <option value="20">20%</option>
+                          <option value="30">30%</option>
+                        </select>
+                        <!--***********Hidden base price***********-->
+                        <span class="new d-none1" data-base="120"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </section>
+      <!--***********Download***********-->
+      <section class="text-center my-4 hide-pdf download">
+        <button class="btn btn-primary px-4" onclick="generatePDF()">Download PDF</button>
+      </section> 
+      <section class="footer-wrap py-2">   
+        <div class="offer-footer text-center text-md-start">
+          <div class="container">
+            <ul>
+              <li><h5>GET FREE HOME DELIVERY WITHIN A 5KM RADIUS FOR SHOPPING ABOVE 3000/-</h5></li>
+              <li><h5>GET 1% EXTRA LOYALTY BONUS TO CUSTOMERS</h5></li>
+            </ul>
+          </div>
+        </div>
+        <div class="container info-section">
+          <div class="row align-items-start mb-4">
+            <!-- Branch 1 -->
+            <div class="col-md-4 mb-4 mb-md-0">
+              <div class="branch-tag">Branch 1</div>
+              <div class="branch-address">Deshmukh Wasti, Bhavdhan Bk.<br>Pune–Paud Road, Pune–411021</div>
+            </div>
+            <!-- Branch 2 -->
+            <div class="col-md-4 mb-4 mb-md-0">
+                <div class="branch-tag">Branch 2</div>
+                <div class="branch-address">
+                    Opp. SBI Bank Gotawadephata<br>
+                    Pirangut, Pune–412115
+                </div>
+            </div>
+            <!-- Phone Section -->
+            <div class="col-md-4">
+                <div class="phone-box">
+                    <div class="phone-icon">
+                        <ion-icon name="call-outline"></ion-icon> ☎
+                    </div>
+                    <div class="phone-numbers">
+                        820 858 7265<br>
+                        832 913 6596
+                    </div>
+                </div>
+            </div>
+          </div>
+          <!-- MRP & Terms -->
+          <div class="row">
+              <div class="col-12">
+                  <div class="mrp-text">
+                      MRP is inclusive of all applicable taxes*
+                  </div>
+
+                  <div class="terms-text">
+                      Quantity restrictions apply. Offers are valid for a limited period and subject to stock availability. 
+                      Images/Photographs shown herein are for indicative purposes only and may not represent the exact product on offer. 
+                      Terms & Conditions apply. For detailed visit INGSA Mart.
+                  </div>
+              </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="js/html2canvas.min.js"></script>
+    <script src="js/jspdf.js"></script>
+    <script src="js/script.js"></script>
+    
+  </body>
+  </html>
